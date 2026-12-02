@@ -42,7 +42,7 @@
     "convert-hrtime": "^5.0.0",
     "core-util-is": "^1.0.3",
     "cosmiconfig": "^10.0.0",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^8.0.0",
     "crypto-random-string": "^6.0.0",
     "debug": "^4.4.0",
     "decode-named-character-reference": "^1.0.2",
