@@ -215,7 +215,7 @@
     "safe-buffer": "^5.1.2",
     "semver": "^7.6.3",
     "semver-diff": "^5.0.0",
-    "semver-regex": "^4.0.5",
+    "semver-regex": "^5.0.0",
     "shebang-command": "^2.0.0",
     "shebang-regex": "^4.0.0",
     "signal-exit": "^4.1.0",
