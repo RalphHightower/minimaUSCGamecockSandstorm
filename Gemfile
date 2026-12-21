@@ -12,7 +12,7 @@ source 'https://rubygems.org'
 
 gem 'jekyll', '~> 4.3', '>= 4.4.1'
 gem 'kramdown', '~> 2.4'
-gem 'sassc-embedded', '~> 1.78'
+gem 'sassc-embedded', '~> 2.0'
 gem 'rake', '~> 13.2', '>= 13.2.1'
 gem 'minima', '~> 2.5', '>= 2.5.2'
 
